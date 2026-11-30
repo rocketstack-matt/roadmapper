@@ -482,8 +482,8 @@ Example: `http://localhost:5002/rocketstack-matt/roadmapper/ffffff/24292f`
 - `express` (^4.22.1): HTTP server framework for local development
 - `axios` (^1.13.4): HTTP client for GitHub API requests
 - `dotenv` (latest): Environment variable management for local development
-- `@upstash/redis` (^1.34.3): REST-based Redis client for Vercel serverless
-- `@upstash/ratelimit` (^2.0.5): Sliding window rate limiting
+- `@upstash/redis` (^1.41.1): REST-based Redis client for Vercel serverless
+- `@upstash/ratelimit` (^2.2.4): Sliding window rate limiting
 - `resend`: Email sending for registration confirmation
 
 ### Dev Dependencies
